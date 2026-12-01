@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "Tahdir (تحضير): lesson-preparation research brief for Arabic teachers"
+abstract: "One command that builds a lesson-preparation brief from open sources: Arabic studies with abstracts and citations, open-access journals, English studies, and printed Arabic books from the Internet Archive with page numbers and licence warnings. Written by Gamal Ayman with AI assistance. Tested with the automated tests in the repository. No independent human review yet."
+authors:
+  - family-names: "Ayman"
+    given-names: "Gamal"
+    orcid: "https://orcid.org/0009-0009-6853-7174"
+version: 0.1.0
+date-released: 2026-12-01
+license: Apache-2.0
+repository-code: "https://github.com/gamal215/tahdir"
+keywords:
+  - arabic
+  - education
+  - lesson-planning
+  - research
